@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interest & Transport Fare Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Financial & Fare Calculator</h1>
+        <p>
+          Quickly calculate <strong>simple interest</strong>,
+          <strong>compound interest</strong>, and <strong>transport fares</strong>
+          with a clean, smooth interface.
+        </p>
+      </header>
+
+      <section class="card" aria-labelledby="interest-heading">
+        <h2 id="interest-heading">Simple & Compound Interest</h2>
+        <form id="interest-form" class="form-grid">
+          <label>
+            Principal Amount
+            <input id="principal" type="number" min="0" step="0.01" placeholder="e.g. 10000" required />
+          </label>
+
+          <label>
+            Annual Rate (%)
+            <input id="rate" type="number" min="0" step="0.01" placeholder="e.g. 5" required />
+          </label>
+
+          <label>
+            Time (years)
+            <input id="time" type="number" min="0" step="0.01" placeholder="e.g. 3" required />
+          </label>
+
+          <label>
+            Compoundings per year
+            <input id="compound-frequency" type="number" min="1" step="1" value="1" required />
+          </label>
+
+          <button type="submit">Calculate Interest</button>
+        </form>
+
+        <div class="results" id="interest-results" aria-live="polite">
+          <p>Enter values and click <em>Calculate Interest</em>.</p>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="fare-heading">
+        <h2 id="fare-heading">Transport Fare Calculator</h2>
+        <form id="fare-form" class="form-grid">
+          <label>
+            Initial/Base Fare
+            <input id="base-fare" type="number" min="0" step="0.01" placeholder="e.g. 2.5" required />
+          </label>
+
+          <label>
+            Distance (km)
+            <input id="distance" type="number" min="0" step="0.01" placeholder="e.g. 12" required />
+          </label>
+
+          <label>
+            Rate per km
+            <input id="rate-per-km" type="number" min="0" step="0.01" placeholder="e.g. 0.75" required />
+          </label>
+
+          <label>
+            Additional Fees
+            <input id="extra-fee" type="number" min="0" step="0.01" value="0" />
+          </label>
+
+          <button type="submit">Calculate Fare</button>
+        </form>
+
+        <div class="results" id="fare-results" aria-live="polite">
+          <p>Enter values and click <em>Calculate Fare</em>.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
